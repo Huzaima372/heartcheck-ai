@@ -6,6 +6,8 @@ enter 13 clinical measurements and get a heart-disease probability from a
 
 Trained on the **UCI Heart Disease (Cleveland)** dataset: 303 patients, 139 with heart disease.
 
+See [Huzaima Aneeq’s HeartCheck AI project notes](https://huzaima.aneeqorax.site/projects/heartcheck-ai/) for a walkthrough of the inputs and how to interpret the demo. This is an educational project and should not be used for clinical decisions.
+
 ```
 heartcheck-ai/
 ├── backend/                  FastAPI API → Render
